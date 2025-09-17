@@ -1,0 +1,247 @@
+
+
+<html><head>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Work+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<meta charset="utf-8"/>
+<title>Lika ulaganje d.o.o. - YUTONG Bus Service</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    function changeLanguage(lang) {
+      const elements = {
+        'home': { 'en': 'Home', 'hr': 'Početna' },
+        'services': { 'en': 'Services', 'hr': 'Usluge' },
+        'about': { 'en': 'About Us', 'hr': 'O nama' },
+        'contact': { 'en': 'Contact', 'hr': 'Kontakt' },
+        'language': { 'en': 'Language', 'hr': 'Jezik' },
+        'request_quote': { 'en': 'Request a Quote', 'hr': 'Zatražite ponudu' },
+        'hero_title': { 'en': 'Your Trusted Partner for YUTONG Bus Services', 'hr': 'Vaš pouzdan partner za servis YUTONG autobusa' },
+        'hero_subtitle': { 'en': 'Lika ulaganje d.o.o. provides comprehensive maintenance, repair, and diagnostic services for YUTONG buses. Our certified technicians ensure your fleet operates at peak performance.', 'hr': 'Lika ulaganje d.o.o. pruža sveobuhvatne usluge održavanja, popravka i dijagnostike za YUTONG autobuse. Naši certificirani tehničari osiguravaju da vaša flota radi s maksimalnim performansama.' },
+        'learn_more': { 'en': 'Learn More', 'hr': 'Saznajte više' },
+        'our_services_title': { 'en': 'Our Services', 'hr': 'Naše usluge' },
+        'our_services_subtitle': { 'en': 'We offer a complete range of services to keep your YUTONG buses running smoothly and efficiently.', 'hr': 'Nudimo kompletan spektar usluga kako bi vaši YUTONG autobusi radili glatko i učinkovito.' },
+        'maintenance_title': { 'en': 'Maintenance', 'hr': 'Održavanje' },
+        'maintenance_subtitle': { 'en': 'Regular maintenance to keep your YUTONG buses in top condition.', 'hr': 'Redovito održavanje kako bi vaši YUTONG autobusi bili u vrhunskom stanju.' },
+        'repairs_title': { 'en': 'Repairs', 'hr': 'Popravci' },
+        'repairs_subtitle': { 'en': 'Expert repairs for all YUTONG bus models, ensuring quick turnaround.', 'hr': 'Stručni popravci za sve modele YUTONG autobusa, osiguravajući brzu uslugu.' },
+        'diagnostics_title': { 'en': 'Diagnostics', 'hr': 'Dijagnostika' },
+        'diagnostics_subtitle': { 'en': 'Advanced diagnostic services to identify and resolve issues efficiently.', 'hr': 'Napredne dijagnostičke usluge za učinkovito prepoznavanje i rješavanje problema.' },
+        'why_choose_us_title': { 'en': 'Why Choose Us?', 'hr': 'Zašto odabrati nas?' },
+        'why_choose_us_subtitle': { 'en': 'Our dedication to quality and customer satisfaction sets us apart.', 'hr': 'Naša posvećenost kvaliteti i zadovoljstvu kupaca nas izdvaja.' },
+        'certified_technicians_title': { 'en': 'Certified Technicians', 'hr': 'Certificirani tehničari' },
+        'certified_technicians_subtitle': { 'en': 'Our team consists of highly trained and certified professionals with extensive experience with YUTONG buses.', 'hr': 'Naš tim se sastoji od visoko obučenih i certificiranih profesionalaca s bogatim iskustvom u radu s YUTONG autobusima.' },
+        'customer_focused_title': { 'en': 'Customer-Focused', 'hr': 'Usmjereni na kupca' },
+        'customer_focused_subtitle': { 'en': 'We prioritize your needs, ensuring a seamless and satisfactory experience from start to finish.', 'hr': 'Prioritet su nam vaše potrebe, osiguravajući besprijekorno i zadovoljavajuće iskustvo od početka do kraja.' },
+        'fast_reliable_title': { 'en': 'Fast & Reliable', 'hr': 'Brzo i pouzdano' },
+        'fast_reliable_subtitle': { 'en': 'We understand the importance of minimizing downtime and provide efficient, reliable service.', 'hr': 'Razumijemo važnost smanjenja vremena zastoja i pružamo učinkovitu, pouzdanu uslugu.' },
+        'about_us_title': { 'en': 'About Lika ulaganje d.o.o.', 'hr': 'O Lika ulaganje d.o.o.' },
+        'about_us_text': { 'en': 'Lika ulaganje d.o.o. is a leading provider of YUTONG bus services, specializing in maintenance, repairs, and diagnostics. With a team of certified technicians and a commitment to customer satisfaction, we ensure your YUTONG fleet operates at its best. Our expertise and dedication make us the trusted partner for all your YUTONG bus service needs.', 'hr': 'Lika ulaganje d.o.o. je vodeći pružatelj usluga za YUTONG autobuse, specijaliziran za održavanje, popravke i dijagnostiku. S timom certificiranih tehničara i posvećenošću zadovoljstvu kupaca, osiguravamo da vaša YUTONG flota radi najbolje moguće. Naša stručnost i posvećenost čine nas pouzdanim partnerom za sve vaše potrebe vezane uz servis YUTONG autobusa.' },
+        'contact_us_title': { 'en': 'Contact Us', 'hr': 'Kontaktirajte nas' },
+        'contact_us_subtitle': { 'en': 'Get in touch for a quote or to learn more about our services.', 'hr': 'Javite nam se za ponudu ili da saznate više o našim uslugama.' },
+        'name_label': { 'en': 'Name', 'hr': 'Ime' },
+        'name_placeholder': { 'en': 'Your Name', 'hr': 'Vaše ime' },
+        'email_label': { 'en': 'Email', 'hr': 'Email' },
+        'email_placeholder': { 'en': 'Your Email', 'hr': 'Vaš Email' },
+        'message_label': { 'en': 'Message', 'hr': 'Poruka' },
+        'message_placeholder': { 'en': 'Your Message', 'hr': 'Vaša poruka' },
+        'send_message': { 'en': 'Send Message', 'hr': 'Pošalji poruku' },
+        'privacy_policy': { 'en': 'Privacy Policy', 'hr': 'Pravila o privatnosti' },
+        'terms_of_service': { 'en': 'Terms of Service', 'hr': 'Uvjeti korištenja' },
+        'footer_text': { 'en': '© 2024 Lika ulaganje d.o.o. All rights reserved.', 'hr': '© 2024 Lika ulaganje d.o.o. Sva prava pridržana.' },
+      };
+      for (const key in elements) {
+        const el = document.getElementById(key);
+        if (el) {
+          if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+            el.placeholder = elements[key][lang];
+          } else {
+            el.innerText = elements[key][lang];
+          }
+        }
+      }
+    }
+</script>
+</head>
+<body class="bg-gray-50">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-white group/design-root overflow-x-hidden" style='font-family: "Work Sans", "Noto Sans", sans-serif;'>
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-gray-200 px-10 py-4 shadow-sm z-10 relative bg-white">
+<div class="flex items-center gap-3 text-gray-800">
+<svg class="h-8 w-8 text-[#1173d4]" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+<h2 class="text-xl font-bold tracking-tight text-gray-900">Lika ulaganje d.o.o.</h2>
+</div>
+<div class="flex flex-1 justify-end gap-6">
+<div class="flex items-center gap-8">
+<a class="text-base font-medium text-gray-600 hover:text-[#1173d4]" href="#" id="home">Home</a>
+<a class="text-base font-medium text-gray-600 hover:text-[#1173d4]" href="#" id="services">Services</a>
+<a class="text-base font-medium text-gray-600 hover:text-[#1173d4]" href="#" id="about">About Us</a>
+<a class="text-base font-medium text-gray-600 hover:text-[#1173d4]" href="#" id="contact">Contact</a>
+<div class="group relative">
+<button class="flex items-center gap-2 text-base font-medium text-gray-600 hover:text-[#1173d4]">
+<span class="material-symbols-outlined">language</span>
+<span id="language">Language</span>
+<span class="material-symbols-outlined transition-transform group-hover:rotate-180">expand_more</span>
+</button>
+<div class="absolute right-0 top-full hidden w-40 rounded-md border border-gray-200 bg-white shadow-lg group-hover:block z-20">
+<a class="block px-4 py-2 text-base text-gray-700 hover:bg-gray-100 hover:text-[#1173d4]" href="#" onclick="changeLanguage('hr'); return false;">Hrvatski</a>
+<a class="block px-4 py-2 text-base text-gray-700 hover:bg-gray-100 hover:text-[#1173d4]" href="#" onclick="changeLanguage('en'); return false;">English</a>
+</div>
+</div>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-md h-10 px-5 bg-gray-100 text-gray-800 text-base font-semibold tracking-[-0.015em] hover:bg-gray-200 transition-colors" id="request_quote">
+<span class="truncate">Request a Quote</span>
+</button>
+</div>
+</header>
+<div class="flex flex-1 justify-center py-10 px-4 sm:px-6 lg:px-8">
+<div class="layout-content-container flex w-full max-w-6xl flex-col">
+<div class="relative overflow-hidden rounded-2xl">
+<div class="flex min-h-[560px] flex-col items-start justify-end bg-cover bg-center bg-no-repeat p-8 md:p-12" style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.6) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDYV5lVfEMLm7LZACDcgOGna-9HS47OZ6yJLc8i8FGXyQJHcQUCluklm6CVlYbF5BjYiGGx16gO1VdkKZB_5lKuoTITlJNvMk_JQ6MWl2Ck1ptfSVZz5eWb6aElwBxLYnlmdC8Al4poGHDrCTFQduIIsbVavk7osJjaiYTnZFpvSJmYP4zqrAfFYsHgXnw0Vft0TE8yJ_dWZmw8NwZ4Sq-NAxeTBjHtzazbnkLEBt-tAg17SFCPr0rtTryHUGupMkXgM7NlTMnqZG7K");'>
+<div class="flex max-w-2xl flex-col gap-4 text-left">
+<h1 class="text-5xl font-bold leading-tight tracking-tighter text-white md:text-6xl" id="hero_title">Your Trusted Partner for YUTONG Bus Services</h1>
+<h2 class="text-lg font-normal leading-relaxed text-gray-200" id="hero_subtitle">
+                    Lika ulaganje d.o.o. provides comprehensive maintenance, repair, and diagnostic services for YUTONG buses. Our certified technicians ensure your fleet operates at peak performance.
+                  </h2>
+</div>
+<button class="mt-8 flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-md h-12 px-6 bg-[#1173d4] text-white text-base font-bold leading-normal tracking-wide shadow-lg transition-transform hover:scale-105" id="learn_more">
+<span class="truncate">Learn More</span>
+</button>
+</div>
+</div>
+<section class="py-16 sm:py-24">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="text-center">
+<h2 class="text-4xl font-bold tracking-tighter text-gray-900" id="our_services_title">Our Services</h2>
+<p class="mx-auto mt-4 max-w-2xl text-lg text-gray-600" id="our_services_subtitle">We offer a complete range of services to keep your YUTONG buses running smoothly and efficiently.</p>
+</div>
+<div class="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+<div class="flex flex-col gap-4 rounded-xl border border-gray-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-lg">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-[#1173d4]/10 text-[#1173d4]">
+<svg fill="currentColor" height="28" viewBox="0 0 256 256" width="28" xmlns="http://www.w3.org/2000/svg">
+<path d="M128,80a48,48,0,1,0,48,48A48.06,48.06,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Zm95.68-93.85L135.68,18a15.88,15.88,0,0,0-15.36,0l-88,48.17a16,16,0,0,0-8.32,14v95.64a16,16,0,0,0,8.32,14l88,48.17a15.88,15.88,0,0,0,15.36,0l88-48.17h0a16,16,0,0,0,8.32-14V80.18A16,16,0,0,0,223.68,66.15ZM128,224,40,175.82V80.18L128,32l88,48.17v95.64Z"></path>
+</svg>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-xl font-bold text-gray-900" id="maintenance_title">Maintenance</h3>
+<p class="text-base text-gray-600" id="maintenance_subtitle">Regular maintenance to keep your YUTONG buses in top condition.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-gray-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-lg">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-[#1173d4]/10 text-[#1173d4]">
+<svg fill="currentColor" height="28" viewBox="0 0 256 256" width="28" xmlns="http://www.w3.org/2000/svg">
+<path d="M226.76,69a8,8,0,0,0-12.84-2.88l-40.3,37.19-17.23-3.7-3.7-17.23,37.19-40.3A8,8,0,0,0,187,29.24,72,72,0,0,0,88,96,72.34,72.34,0,0,0,94,124.94L33.79,177c-.15.12-.29.26-.43.39a32,32,0,0,0,45.26,45.26c.13-.13.27-.28.39-.42L131.06,162A72,72,0,0,0,232,96,71.56,71.56,0,0,0,226.76,69ZM160,152a56.14,56.14,0,0,1-27.07-7,8,8,0,0,0-9.92,1.77L67.11,211.51a16,16,0,0,1-22.62-22.62L109.18,133a8,8,0,0,0,1.77-9.93,56,56,0,0,1,58.36-82.31l-31.2,33.81a8,8,0,0,0-1.94,7.1L141.83,108a8,8,0,0,0,6.14,6.14l26.35,5.66a8,8,0,0,0,7.1-1.94l33.81-31.2A56.06,56.06,0,0,1,160,152Z"></path>
+</svg>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-xl font-bold text-gray-900" id="repairs_title">Repairs</h3>
+<p class="text-base text-gray-600" id="repairs_subtitle">Expert repairs for all YUTONG bus models, ensuring quick turnaround.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-gray-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-lg">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-[#1173d4]/10 text-[#1173d4]">
+<svg fill="currentColor" height="28" viewBox="0 0 256 256" width="28" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-xl font-bold text-gray-900" id="diagnostics_title">Diagnostics</h3>
+<p class="text-base text-gray-600" id="diagnostics_subtitle">Advanced diagnostic services to identify and resolve issues efficiently.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-gray-50 py-16 sm:py-24 rounded-2xl">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="text-center">
+<h2 class="text-4xl font-bold tracking-tighter text-gray-900" id="why_choose_us_title">Why Choose Us?</h2>
+<p class="mx-auto mt-4 max-w-2xl text-lg text-gray-600" id="why_choose_us_subtitle">Our dedication to quality and customer satisfaction sets us apart.</p>
+</div>
+<div class="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+<div class="flex flex-col items-center text-center gap-4 rounded-xl bg-white p-8">
+<div class="flex h-14 w-14 items-center justify-center rounded-full bg-[#1173d4]/10 text-[#1173d4]">
+<svg fill="currentColor" height="32" viewBox="0 0 256 256" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M248,128a56,56,0,1,0-96,39.14V224a8,8,0,0,0,11.58,7.16L192,216.94l28.42,14.22A8,8,0,0,0,232,224V167.14A55.81,55.81,0,0,0,248,128ZM192,88a40,40,0,1,1-40,40A40,40,0,0,1,192,88Zm3.58,112.84a8,8,0,0,0-7.16,0L168,211.06V178.59a55.94,55.94,0,0,0,48,0v32.47ZM136,192a8,8,0,0,1-8,8H40a16,16,0,0,1-16-16V56A16,16,0,0,1,40,40H216a16,16,0,0,1,16,16,8,8,0,0,1-16,0H40V184h88A8,8,0,0,1,136,192Zm-16-56a8,8,0,0,1-8,8H72a8,8,0,0,1,0-16h40A8,8,0,0,1,120,136Zm0-32a8,8,0,0,1-8,8H72a8,8,0,0,1,0-16h40A8,8,0,0,1,120,104Z"></path>
+</svg>
+</div>
+<h3 class="text-xl font-bold text-gray-900" id="certified_technicians_title">Certified Technicians</h3>
+<p class="text-base text-gray-600" id="certified_technicians_subtitle">Our team consists of highly trained and certified professionals with extensive experience with YUTONG buses.</p>
+</div>
+<div class="flex flex-col items-center text-center gap-4 rounded-xl bg-white p-8">
+<div class="flex h-14 w-14 items-center justify-center rounded-full bg-[#1173d4]/10 text-[#1173d4]">
+<svg fill="currentColor" height="32" viewBox="0 0 256 256" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M117.25,157.92a60,60,0,1,0-66.5,0A95.83,95.83,0,0,0,3.53,195.63a8,8,0,1,0,13.4,8.74,80,80,0,0,1,134.14,0,8,8,0,0,0,13.4-8.74A95.83,95.83,0,0,0,117.25,157.92ZM40,108a44,44,0,1,1,44,44A44.05,44.05,0,0,1,40,108Zm210.14,98.7a8,8,0,0,1-11.07-2.33A79.83,79.83,0,0,0,172,168a8,8,0,0,1,0-16,44,44,0,1,0-16.34-84.87,8,8,0,1,1-5.94-14.85,60,60,0,0,1,55.53,105.64,95.83,95.83,0,0,1,47.22,37.71A8,8,0,0,1,250.14,206.7Z"></path>
+</svg>
+</div>
+<h3 class="text-xl font-bold text-gray-900" id="customer_focused_title">Customer-Focused</h3>
+<p class="text-base text-gray-600" id="customer_focused_subtitle">We prioritize your needs, ensuring a seamless and satisfactory experience from start to finish.</p>
+</div>
+<div class="flex flex-col items-center text-center gap-4 rounded-xl bg-white p-8">
+<div class="flex h-14 w-14 items-center justify-center rounded-full bg-[#1173d4]/10 text-[#1173d4]">
+<svg fill="currentColor" height="32" viewBox="0 0 256 256" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"></path>
+</svg>
+</div>
+<h3 class="text-xl font-bold text-gray-900" id="fast_reliable_title">Fast &amp; Reliable</h3>
+<p class="text-base text-gray-600" id="fast_reliable_subtitle">We understand the importance of minimizing downtime and provide efficient, reliable service.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 sm:py-24">
+<div class="mx-auto grid max-w-7xl grid-cols-1 gap-16 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+<div class="flex flex-col justify-center">
+<h2 class="text-4xl font-bold tracking-tighter text-gray-900" id="about_us_title">About Lika ulaganje d.o.o.</h2>
+<p class="mt-4 text-lg text-gray-600" id="about_us_text">
+                    Lika ulaganje d.o.o. is a leading provider of YUTONG bus services, specializing in maintenance, repairs, and diagnostics. With a team of certified technicians and a commitment to customer satisfaction, we ensure your YUTONG fleet operates at its best. Our expertise and dedication make us the trusted partner for all your YUTONG bus service needs.
+                  </p>
+</div>
+<div class="rounded-2xl bg-white p-8 shadow-lg border border-gray-200">
+<h2 class="text-3xl font-bold tracking-tighter text-gray-900" id="contact_us_title">Contact Us</h2>
+<p class="mt-2 text-gray-600" id="contact_us_subtitle">Get in touch for a quote or to learn more about our services.</p>
+<form class="mt-8 space-y-6">
+<label class="block">
+<span class="text-base font-medium text-gray-700" id="name_label">Name</span>
+<input class="form-input mt-2 block w-full rounded-md border-gray-300 bg-gray-50 shadow-sm focus:border-[#1173d4] focus:ring focus:ring-[#1173d4] focus:ring-opacity-50 h-12 px-4" id="name_placeholder" placeholder="Your Name" type="text"/>
+</label>
+<label class="block">
+<span class="text-base font-medium text-gray-700" id="email_label">Email</span>
+<input class="form-input mt-2 block w-full rounded-md border-gray-300 bg-gray-50 shadow-sm focus:border-[#1173d4] focus:ring focus:ring-[#1173d4] focus:ring-opacity-50 h-12 px-4" id="email_placeholder" placeholder="Your Email" type="email"/>
+</label>
+<label class="block">
+<span class="text-base font-medium text-gray-700" id="message_label">Message</span>
+<textarea class="form-textarea mt-2 block w-full rounded-md border-gray-300 bg-gray-50 shadow-sm focus:border-[#1173d4] focus:ring focus:ring-[#1173d4] focus:ring-opacity-50 min-h-32 p-4" id="message_placeholder" placeholder="Your Message"></textarea>
+</label>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-md h-12 px-6 bg-[#1173d4] text-white text-base font-bold leading-normal tracking-wide shadow-lg transition-transform hover:scale-105" id="send_message">
+<span class="truncate">Send Message</span>
+</button>
+</form>
+</div>
+</div>
+</section>
+</div>
+</div>
+<footer class="bg-gray-100">
+<div class="mx-auto max-w-7xl py-12 px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col items-center justify-between gap-6 md:flex-row">
+<div class="flex items-center gap-4">
+<a class="text-base text-gray-500 hover:text-gray-900" href="#" id="privacy_policy">Privacy Policy</a>
+<a class="text-base text-gray-500 hover:text-gray-900" href="#" id="terms_of_service">Terms of Service</a>
+</div>
+<p class="text-base text-gray-500" id="footer_text">© 2024 Lika ulaganje d.o.o. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        changeLanguage('en');
+    });
+</script>
+</div></body></html>
+
+
